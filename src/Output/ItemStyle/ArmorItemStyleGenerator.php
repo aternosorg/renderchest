@@ -51,6 +51,8 @@ class ArmorItemStyleGenerator extends ItemStyleGenerator
         "minecraft:netherite_leggings",
         "minecraft:netherite_chestplate",
         "minecraft:netherite_helmet",
+
+        "minecraft:turtle_helmet",
     ];
 
     /**
