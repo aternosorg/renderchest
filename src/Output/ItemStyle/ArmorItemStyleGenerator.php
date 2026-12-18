@@ -123,7 +123,7 @@ class ArmorItemStyleGenerator extends ItemStyleGenerator
                 ->setProperties([
                     "background-image" => $this->item->getGenerator()->getItemCSSUrl(LeatherArmorTrimModelGenerator::getNamespace() . ":" . $name . "_base", $fallbackTexture),
                     "-webkit-mask-image" => $this->item->getGenerator()->getItemCSSUrl($this->item->getLocator(), $fallbackTexture),
-                    "--" . $prefix . "layer-1-tint" => "#9e643f"
+                    "--" . $prefix . "layer-1-tint" => "#a06540"
                 ]),
             (new PropertyListEntry($this->getCssSelector() . ":before"))
                 ->setProperties([
