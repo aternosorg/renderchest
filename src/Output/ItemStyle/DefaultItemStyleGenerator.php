@@ -12,7 +12,10 @@ class DefaultItemStyleGenerator extends ItemStyleGenerator
         "minecraft:experience_bottle",
         "minecraft:enchanted_golden_apple",
         "minecraft:enchanted_book",
-        "minecraft:written_book"
+        "minecraft:written_book",
+        "minecraft:nether_star",
+        "minecraft:end_crystal",
+        "minecraft:debug_stick"
     ];
 
     /**
