@@ -8,7 +8,7 @@ use Aternos\Renderchest\Output\ItemLibraryGenerator;
 
 class PotionItemStyleGenerator extends ItemStyleGenerator
 {
-    protected const EMPTY_POTION_COLOR = "#f800f8";
+    protected const EMPTY_POTION_COLOR = "#385dc6";
 
     protected const POTION_ITEMS = [
         "minecraft:potion" => [
