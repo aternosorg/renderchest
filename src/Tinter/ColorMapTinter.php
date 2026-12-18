@@ -31,15 +31,17 @@ abstract class ColorMapTinter implements Tinterface
         $mapImage = $map->getImage();
         $width = $mapImage->getImageWidth();
         $height = $mapImage->getImageHeight();
-        $x = floor($this->sampleX * $width);
-        $y = floor($this->sampleY * $height);
 
-        $index = $y * $width + $x;
+        // Minecraft always samples color maps as 256x256 images, see ColorMapColorUtil
+        $x = (int)($this->sampleX * 255.0);
+        $y = (int)($this->sampleY * 255.0);
+
+        $index = $y * 256 + $x;
         if ($index < 0 || $index >= $width * $height) {
             return new ImagickPixel("#ff00ff");
         }
 
-        $x = floor($index % $width);
+        $x = $index % $width;
         $y = intdiv($index, $width);
 
         return $mapImage->getImagePixelColor($x, $y);
