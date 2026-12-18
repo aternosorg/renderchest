@@ -14,11 +14,11 @@ class GrassTinter extends ColorMapTinter
      */
     public static function fromData(stdClass $data, ResourceManagerInterface $resourceManager): static
     {
-        $temperature = isset($data->temperature) && is_numeric($data->temperature) ?? 0.5;
-        $downfall = isset($data->downfall) && is_numeric($data->downfall) ?? 1;
+        $temperature = isset($data->temperature) && is_numeric($data->temperature) ? floatval($data->temperature) : 0.5;
+        $downfall = isset($data->downfall) && is_numeric($data->downfall) ? floatval($data->downfall) : 1.0;
 
-        $x = 1.0 - ($downfall * $temperature);
-        $y = 1.0 - $temperature;
+        $x = 1.0 - $temperature;
+        $y = 1.0 - ($downfall * $temperature);
 
         return (new static($resourceManager))->setSamplePosition($x, $y);
     }
