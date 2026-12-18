@@ -22,6 +22,7 @@ class Constants
     ];
 
     const TRIM_DARKER_MATERIALS = [
+        "copper",
         "iron",
         "gold",
         "diamond",
